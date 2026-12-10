@@ -1,2 +1,2 @@
-# LighthouseACS
-Real-Time Compositing Software For Animation
+# Lighthouse - Animation Compositing Software
+soon(tm)
